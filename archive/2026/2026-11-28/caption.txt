@@ -1,0 +1,12 @@
+Land Nav Puzzle #10 - Error Budget (medium)
+
+Your position (star) is fixed. Lateral error at a feature = distance x tan(uncertainty). Measure distances with the grid (1 square = 1 km). Which feature (A, B, or C) adds the LARGEST lateral position error?
+
+Angular uncertainty of each sighting:
+  A: Water Tower    +/- 2.0°
+  B: Bridge         +/- 4.0°
+  C: Radio Mast     +/- 1.0°
+
+Drop your answer (A, B, or C) in the comments! Full plotted solution posts tomorrow.
+
+#landnavigation #mapandcompass #orienteering #navigation #hiking #survival #puzzle #backcountry
