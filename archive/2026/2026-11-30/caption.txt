@@ -1,0 +1,11 @@
+Land Nav Puzzle #12 - Reverse Resection (hard)
+
+You are standing at the marked position and sight an unidentified feature. Which lettered feature (A, B, or C) did you sight?
+
+Bearing to the unidentified feature: 236°
+Bearings are MAGNETIC. Declination: +8.0° (E positive).
+Map north (up) is TRUE north.
+
+Drop your answer (A, B, or C) in the comments! Full plotted solution posts tomorrow.
+
+#landnavigation #mapandcompass #orienteering #navigation #hiking #survival #puzzle #backcountry

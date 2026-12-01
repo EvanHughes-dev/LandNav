@@ -142,5 +142,17 @@
     "puzzle_image": "archive/2026/2026-11-29/puzzle.png",
     "solution_image": "archive/2026/2026-11-29/solution.png",
     "posted": null
+  },
+  {
+    "date": "2026-11-30",
+    "number": 12,
+    "variant": "reverse_resection",
+    "difficulty": "hard",
+    "seed": 20260011,
+    "answer": "A",
+    "answer_text": "A (Saddle)",
+    "puzzle_image": "archive/2026/2026-11-30/puzzle.png",
+    "solution_image": "archive/2026/2026-11-30/solution.png",
+    "posted": null
   }
 ]
