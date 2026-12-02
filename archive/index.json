@@ -154,5 +154,17 @@
     "puzzle_image": "archive/2026/2026-11-30/puzzle.png",
     "solution_image": "archive/2026/2026-11-30/solution.png",
     "posted": null
+  },
+  {
+    "date": "2026-12-02",
+    "number": 14,
+    "variant": "running_fix",
+    "difficulty": "hard",
+    "seed": 20260013,
+    "answer": "C",
+    "answer_text": "C",
+    "puzzle_image": "archive/2026/2026-12-02/puzzle.png",
+    "solution_image": "archive/2026/2026-12-02/solution.png",
+    "posted": null
   }
 ]
