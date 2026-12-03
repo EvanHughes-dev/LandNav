@@ -166,5 +166,17 @@
     "puzzle_image": "archive/2026/2026-12-02/puzzle.png",
     "solution_image": "archive/2026/2026-12-02/solution.png",
     "posted": null
+  },
+  {
+    "date": "2026-12-03",
+    "number": 15,
+    "variant": "error_budget",
+    "difficulty": "hard",
+    "seed": 20260014,
+    "answer": "B",
+    "answer_text": "B (Ranger Station)",
+    "puzzle_image": "archive/2026/2026-12-03/puzzle.png",
+    "solution_image": "archive/2026/2026-12-03/solution.png",
+    "posted": null
   }
 ]

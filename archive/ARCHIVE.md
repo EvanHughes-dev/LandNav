@@ -1,9 +1,10 @@
 # Land Navigation Puzzle Archive
 
-Total daily puzzles archived: **14**
+Total daily puzzles archived: **15**
 
 | Date | # | Variant | Difficulty | Answer | Puzzle | Solution | Instagram |
 | --- | ---: | --- | --- | --- | --- | --- | --- |
+| 2026-12-03 | 15 | error_budget | hard | **B (Ranger Station)** | [Puzzle](2026/2026-12-03/puzzle.png) | [Solution](2026/2026-12-03/solution.png) | Pending |
 | 2026-12-02 | 14 | running_fix | hard | **C** | [Puzzle](2026/2026-12-02/puzzle.png) | [Solution](2026/2026-12-02/solution.png) | Pending |
 | 2026-11-30 | 12 | reverse_resection | hard | **A (Saddle)** | [Puzzle](2026/2026-11-30/puzzle.png) | [Solution](2026/2026-11-30/solution.png) | Pending |
 | 2026-11-29 | 11 | resection | hard | **A** | [Puzzle](2026/2026-11-29/puzzle.png) | [Solution](2026/2026-11-29/solution.png) | Pending |
