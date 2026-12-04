@@ -178,5 +178,17 @@
     "puzzle_image": "archive/2026/2026-12-03/puzzle.png",
     "solution_image": "archive/2026/2026-12-03/solution.png",
     "posted": null
+  },
+  {
+    "date": "2026-12-04",
+    "number": 16,
+    "variant": "resection",
+    "difficulty": "very_hard",
+    "seed": 20260015,
+    "answer": "C",
+    "answer_text": "C",
+    "puzzle_image": "archive/2026/2026-12-04/puzzle.png",
+    "solution_image": "archive/2026/2026-12-04/solution.png",
+    "posted": null
   }
 ]
