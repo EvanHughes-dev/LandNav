@@ -1,9 +1,10 @@
 # Land Navigation Puzzle Archive
 
-Total daily puzzles archived: **16**
+Total daily puzzles archived: **17**
 
 | Date | # | Variant | Difficulty | Answer | Puzzle | Solution | Instagram |
 | --- | ---: | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 | 17 | reverse_resection | very_hard | **A (Fire Tower)** | [Puzzle](2026/2026-12-05/puzzle.png) | [Solution](2026/2026-12-05/solution.png) | Pending |
 | 2026-12-04 | 16 | resection | very_hard | **C** | [Puzzle](2026/2026-12-04/puzzle.png) | [Solution](2026/2026-12-04/solution.png) | Pending |
 | 2026-12-03 | 15 | error_budget | hard | **B (Ranger Station)** | [Puzzle](2026/2026-12-03/puzzle.png) | [Solution](2026/2026-12-03/solution.png) | Pending |
 | 2026-12-02 | 14 | running_fix | hard | **C** | [Puzzle](2026/2026-12-02/puzzle.png) | [Solution](2026/2026-12-02/solution.png) | Pending |
