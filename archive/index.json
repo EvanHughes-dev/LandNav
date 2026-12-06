@@ -202,5 +202,17 @@
     "puzzle_image": "archive/2026/2026-12-05/puzzle.png",
     "solution_image": "archive/2026/2026-12-05/solution.png",
     "posted": null
+  },
+  {
+    "date": "2026-12-06",
+    "number": 18,
+    "variant": "intersection",
+    "difficulty": "very_hard",
+    "seed": 20260017,
+    "answer": "B",
+    "answer_text": "B",
+    "puzzle_image": "archive/2026/2026-12-06/puzzle.png",
+    "solution_image": "archive/2026/2026-12-06/solution.png",
+    "posted": null
   }
 ]
