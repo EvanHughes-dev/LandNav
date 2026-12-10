@@ -1,9 +1,10 @@
 # Land Navigation Puzzle Archive
 
-Total daily puzzles archived: **20**
+Total daily puzzles archived: **21**
 
 | Date | # | Variant | Difficulty | Answer | Puzzle | Solution | Instagram |
 | --- | ---: | --- | --- | --- | --- | --- | --- |
+| 2026-12-09 | 21 | resection | easy | **C** | [Puzzle](2026/2026-12-09/puzzle.png) | [Solution](2026/2026-12-09/solution.png) | Pending |
 | 2026-12-08 | 20 | error_budget | very_hard | **C (Lookout Rock)** | [Puzzle](2026/2026-12-08/puzzle.png) | [Solution](2026/2026-12-08/solution.png) | Pending |
 | 2026-12-07 | 19 | running_fix | very_hard | **B** | [Puzzle](2026/2026-12-07/puzzle.png) | [Solution](2026/2026-12-07/solution.png) | Pending |
 | 2026-12-06 | 18 | intersection | very_hard | **B** | [Puzzle](2026/2026-12-06/puzzle.png) | [Solution](2026/2026-12-06/solution.png) | Pending |
