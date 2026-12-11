@@ -250,5 +250,17 @@
     "puzzle_image": "archive/2026/2026-12-09/puzzle.png",
     "solution_image": "archive/2026/2026-12-09/solution.png",
     "posted": null
+  },
+  {
+    "date": "2026-12-11",
+    "number": 23,
+    "variant": "intersection",
+    "difficulty": "easy",
+    "seed": 20260022,
+    "answer": "C",
+    "answer_text": "C",
+    "puzzle_image": "archive/2026/2026-12-11/puzzle.png",
+    "solution_image": "archive/2026/2026-12-11/solution.png",
+    "posted": null
   }
 ]
