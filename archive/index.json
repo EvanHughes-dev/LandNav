@@ -262,5 +262,17 @@
     "puzzle_image": "archive/2026/2026-12-11/puzzle.png",
     "solution_image": "archive/2026/2026-12-11/solution.png",
     "posted": null
+  },
+  {
+    "date": "2026-12-12",
+    "number": 24,
+    "variant": "running_fix",
+    "difficulty": "easy",
+    "seed": 20260023,
+    "answer": "B",
+    "answer_text": "B",
+    "puzzle_image": "archive/2026/2026-12-12/puzzle.png",
+    "solution_image": "archive/2026/2026-12-12/solution.png",
+    "posted": null
   }
 ]
