@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-13",
+  "number": 25,
+  "slides": [
+    "archive/2026/2026-12-13/ig_puzzle.jpg",
+    "archive/2026/2026-12-12/ig_solution.jpg"
+  ],
+  "caption": "Yesterday's Answer (#24): B \u2014 swipe to Slide 2 for the full plotted solution.\n\nLand Nav Puzzle #25 - Error Budget (easy)\n\nYour position (star) is fixed. Lateral error at a feature = distance x tan(uncertainty). Measure distances with the grid (1 square = 1 km). Which feature (A, B, or C) adds the LARGEST lateral position error?\n\nAngular uncertainty of each sighting:\n  A: Ranger Station +/- 2.0\u00b0\n  B: Church Spire   +/- 3.0\u00b0\n  C: Fire Tower     +/- 1.0\u00b0\n\nDrop your answer (A, B, or C) in the comments! Full plotted solution posts tomorrow.\n\n#landnavigation #mapandcompass #orienteering #navigation #hiking #survival #puzzle #backcountry",
+  "has_solution": true,
+  "yesterday_date": "2026-12-12",
+  "yesterday_answer": "B"
+}

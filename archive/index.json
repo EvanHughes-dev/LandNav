@@ -274,5 +274,17 @@
     "puzzle_image": "archive/2026/2026-12-12/puzzle.png",
     "solution_image": "archive/2026/2026-12-12/solution.png",
     "posted": null
+  },
+  {
+    "date": "2026-12-13",
+    "number": 25,
+    "variant": "error_budget",
+    "difficulty": "easy",
+    "seed": 20260024,
+    "answer": "B",
+    "answer_text": "B (Church Spire)",
+    "puzzle_image": "archive/2026/2026-12-13/puzzle.png",
+    "solution_image": "archive/2026/2026-12-13/solution.png",
+    "posted": null
   }
 ]
