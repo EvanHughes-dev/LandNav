@@ -286,5 +286,17 @@
     "puzzle_image": "archive/2026/2026-12-13/puzzle.png",
     "solution_image": "archive/2026/2026-12-13/solution.png",
     "posted": null
+  },
+  {
+    "date": "2026-12-15",
+    "number": 27,
+    "variant": "reverse_resection",
+    "difficulty": "medium",
+    "seed": 20260026,
+    "answer": "B",
+    "answer_text": "B (Old Barn)",
+    "puzzle_image": "archive/2026/2026-12-15/puzzle.png",
+    "solution_image": "archive/2026/2026-12-15/solution.png",
+    "posted": null
   }
 ]
