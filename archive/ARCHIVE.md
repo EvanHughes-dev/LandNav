@@ -1,9 +1,10 @@
 # Land Navigation Puzzle Archive
 
-Total daily puzzles archived: **25**
+Total daily puzzles archived: **26**
 
 | Date | # | Variant | Difficulty | Answer | Puzzle | Solution | Instagram |
 | --- | ---: | --- | --- | --- | --- | --- | --- |
+| 2026-12-16 | 28 | intersection | medium | **A** | [Puzzle](2026/2026-12-16/puzzle.png) | [Solution](2026/2026-12-16/solution.png) | Pending |
 | 2026-12-15 | 27 | reverse_resection | medium | **B (Old Barn)** | [Puzzle](2026/2026-12-15/puzzle.png) | [Solution](2026/2026-12-15/solution.png) | Pending |
 | 2026-12-13 | 25 | error_budget | easy | **B (Church Spire)** | [Puzzle](2026/2026-12-13/puzzle.png) | [Solution](2026/2026-12-13/solution.png) | Pending |
 | 2026-12-12 | 24 | running_fix | easy | **B** | [Puzzle](2026/2026-12-12/puzzle.png) | [Solution](2026/2026-12-12/solution.png) | Pending |
