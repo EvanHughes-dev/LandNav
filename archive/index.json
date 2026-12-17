@@ -310,5 +310,17 @@
     "puzzle_image": "archive/2026/2026-12-16/puzzle.png",
     "solution_image": "archive/2026/2026-12-16/solution.png",
     "posted": null
+  },
+  {
+    "date": "2026-12-17",
+    "number": 29,
+    "variant": "running_fix",
+    "difficulty": "medium",
+    "seed": 20260028,
+    "answer": "B",
+    "answer_text": "B",
+    "puzzle_image": "archive/2026/2026-12-17/puzzle.png",
+    "solution_image": "archive/2026/2026-12-17/solution.png",
+    "posted": null
   }
 ]
