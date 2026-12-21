@@ -1,9 +1,10 @@
 # Land Navigation Puzzle Archive
 
-Total daily puzzles archived: **30**
+Total daily puzzles archived: **31**
 
 | Date | # | Variant | Difficulty | Answer | Puzzle | Solution | Instagram |
 | --- | ---: | --- | --- | --- | --- | --- | --- |
+| 2026-12-21 | 33 | intersection | hard | **C** | [Puzzle](2026/2026-12-21/puzzle.png) | [Solution](2026/2026-12-21/solution.png) | Pending |
 | 2026-12-20 | 32 | reverse_resection | hard | **B (Fire Tower)** | [Puzzle](2026/2026-12-20/puzzle.png) | [Solution](2026/2026-12-20/solution.png) | Pending |
 | 2026-12-19 | 31 | resection | hard | **B** | [Puzzle](2026/2026-12-19/puzzle.png) | [Solution](2026/2026-12-19/solution.png) | Pending |
 | 2026-12-18 | 30 | error_budget | medium | **C (Lookout Rock)** | [Puzzle](2026/2026-12-18/puzzle.png) | [Solution](2026/2026-12-18/solution.png) | Pending |

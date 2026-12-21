@@ -358,5 +358,17 @@
     "puzzle_image": "archive/2026/2026-12-20/puzzle.png",
     "solution_image": "archive/2026/2026-12-20/solution.png",
     "posted": null
+  },
+  {
+    "date": "2026-12-21",
+    "number": 33,
+    "variant": "intersection",
+    "difficulty": "hard",
+    "seed": 20260032,
+    "answer": "C",
+    "answer_text": "C",
+    "puzzle_image": "archive/2026/2026-12-21/puzzle.png",
+    "solution_image": "archive/2026/2026-12-21/solution.png",
+    "posted": null
   }
 ]
