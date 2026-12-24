@@ -394,5 +394,17 @@
     "puzzle_image": "archive/2026/2026-12-23/puzzle.png",
     "solution_image": "archive/2026/2026-12-23/solution.png",
     "posted": null
+  },
+  {
+    "date": "2026-12-24",
+    "number": 36,
+    "variant": "resection",
+    "difficulty": "very_hard",
+    "seed": 20260035,
+    "answer": "B",
+    "answer_text": "B",
+    "puzzle_image": "archive/2026/2026-12-24/puzzle.png",
+    "solution_image": "archive/2026/2026-12-24/solution.png",
+    "posted": null
   }
 ]

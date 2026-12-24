@@ -1,9 +1,10 @@
 # Land Navigation Puzzle Archive
 
-Total daily puzzles archived: **33**
+Total daily puzzles archived: **34**
 
 | Date | # | Variant | Difficulty | Answer | Puzzle | Solution | Instagram |
 | --- | ---: | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 | 36 | resection | very_hard | **B** | [Puzzle](2026/2026-12-24/puzzle.png) | [Solution](2026/2026-12-24/solution.png) | Pending |
 | 2026-12-23 | 35 | error_budget | hard | **C (Quarry Rim)** | [Puzzle](2026/2026-12-23/puzzle.png) | [Solution](2026/2026-12-23/solution.png) | Pending |
 | 2026-12-22 | 34 | running_fix | hard | **C** | [Puzzle](2026/2026-12-22/puzzle.png) | [Solution](2026/2026-12-22/solution.png) | Pending |
 | 2026-12-21 | 33 | intersection | hard | **C** | [Puzzle](2026/2026-12-21/puzzle.png) | [Solution](2026/2026-12-21/solution.png) | Pending |
