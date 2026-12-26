@@ -418,5 +418,17 @@
     "puzzle_image": "archive/2026/2026-12-25/puzzle.png",
     "solution_image": "archive/2026/2026-12-25/solution.png",
     "posted": null
+  },
+  {
+    "date": "2026-12-26",
+    "number": 38,
+    "variant": "intersection",
+    "difficulty": "very_hard",
+    "seed": 20260037,
+    "answer": "A",
+    "answer_text": "A",
+    "puzzle_image": "archive/2026/2026-12-26/puzzle.png",
+    "solution_image": "archive/2026/2026-12-26/solution.png",
+    "posted": null
   }
 ]
