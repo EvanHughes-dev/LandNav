@@ -1,9 +1,10 @@
 # Land Navigation Puzzle Archive
 
-Total daily puzzles archived: **37**
+Total daily puzzles archived: **38**
 
 | Date | # | Variant | Difficulty | Answer | Puzzle | Solution | Instagram |
 | --- | ---: | --- | --- | --- | --- | --- | --- |
+| 2026-12-28 | 40 | error_budget | very_hard | **B (Water Tower)** | [Puzzle](2026/2026-12-28/puzzle.png) | [Solution](2026/2026-12-28/solution.png) | Pending |
 | 2026-12-27 | 39 | running_fix | very_hard | **C** | [Puzzle](2026/2026-12-27/puzzle.png) | [Solution](2026/2026-12-27/solution.png) | Pending |
 | 2026-12-26 | 38 | intersection | very_hard | **A** | [Puzzle](2026/2026-12-26/puzzle.png) | [Solution](2026/2026-12-26/solution.png) | Pending |
 | 2026-12-25 | 37 | reverse_resection | very_hard | **A (Quarry Rim)** | [Puzzle](2026/2026-12-25/puzzle.png) | [Solution](2026/2026-12-25/solution.png) | Pending |
