@@ -466,5 +466,17 @@
     "puzzle_image": "archive/2026/2026-12-29/puzzle.png",
     "solution_image": "archive/2026/2026-12-29/solution.png",
     "posted": null
+  },
+  {
+    "date": "2026-12-30",
+    "number": 42,
+    "variant": "reverse_resection",
+    "difficulty": "easy",
+    "seed": 20260041,
+    "answer": "C",
+    "answer_text": "C (Lookout Rock)",
+    "puzzle_image": "archive/2026/2026-12-30/puzzle.png",
+    "solution_image": "archive/2026/2026-12-30/solution.png",
+    "posted": null
   }
 ]
